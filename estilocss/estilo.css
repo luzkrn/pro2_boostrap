@@ -1,0 +1,56 @@
+.contenedor{
+    padding: 10px;
+    background-color: #AF4D98;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 1fr 2fr ;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                        "menuu menuu menuu"
+                        "car1 car2 carrusel"
+                        "pie pie pie";
+}
+.titulo{
+    background-color: #D66BA0;
+    grid-area: titulo;
+    padding: 10px;
+
+}
+.guia{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu{
+    padding: 10px;
+    background-color: #ffffff;
+    grid-area: menuu;
+}
+.car1{
+    padding: 10px;
+    background-color: #F4E4BA;
+    grid-area: car1;
+}
+.car2{
+    padding: 10px;
+    background-color: #F4E4BA;
+    grid-area: car2;
+    
+}
+.carrusel{
+    border: 20px;
+    padding: 10px;
+    background-color: #F4E4BA;
+    grid-area: carrusel;
+}
+.parafo{
+    padding: 20px;
+    background-color: #D66BA0;
+}
+.pie{
+    background-color: #9DF7E5;
+    grid-area: pie;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
